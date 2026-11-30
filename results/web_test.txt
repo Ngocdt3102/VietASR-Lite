@@ -1,0 +1,7 @@
+xin chào => xin chào | closed set: xin chào
+cảm ơn => cảm ơn | closed set: cảm ơn
+tạm biệt => tạm iọc | closed set: tạm biệt
+tôi đi học => tạm đi học | closed set: tôi đi học
+chúc ngủ ngon => chúc ngủ ngon | closed set: chúc ngủ ngon
+hẹn gặp lại => hẹn gặp lại | closed set: hẹn gặp lại
+WEB TEST PASSED: 6 sample requests, invalid audio, silence, UI route

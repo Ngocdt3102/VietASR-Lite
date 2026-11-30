@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+data/
+checkpoints/
+*.pth
+/checkpoints_backup_*/

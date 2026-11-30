@@ -1,0 +1,19 @@
+feature,text,speaker
+demo/train/01_1.npy,xin chào,espeak_vi
+demo/train/01_2.npy,xin chào,espeak_vi
+demo/train/01_3.npy,xin chào,espeak_vi
+demo/train/02_1.npy,cảm ơn,espeak_vi
+demo/train/02_2.npy,cảm ơn,espeak_vi
+demo/train/02_3.npy,cảm ơn,espeak_vi
+demo/train/03_1.npy,tạm biệt,espeak_vi
+demo/train/03_2.npy,tạm biệt,espeak_vi
+demo/train/03_3.npy,tạm biệt,espeak_vi
+demo/train/04_1.npy,tôi đi học,espeak_vi
+demo/train/04_2.npy,tôi đi học,espeak_vi
+demo/train/04_3.npy,tôi đi học,espeak_vi
+demo/train/05_1.npy,chúc ngủ ngon,espeak_vi
+demo/train/05_2.npy,chúc ngủ ngon,espeak_vi
+demo/train/05_3.npy,chúc ngủ ngon,espeak_vi
+demo/train/06_1.npy,hẹn gặp lại,espeak_vi
+demo/train/06_2.npy,hẹn gặp lại,espeak_vi
+demo/train/06_3.npy,hẹn gặp lại,espeak_vi

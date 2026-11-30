@@ -1,0 +1,1 @@
+Browser E2E: BLOCKED by environment (Chromium ERR_BLOCKED_BY_ADMINISTRATOR on localhost). No claim of full UI validation. JavaScript syntax: PASS (node --check). HTTP GET/POST and sample inference: PASS, see web_test.txt. Microphone not tested.

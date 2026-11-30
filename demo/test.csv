@@ -1,0 +1,7 @@
+feature,text,speaker
+demo/test/01_1.npy,xin chào,espeak_vi
+demo/test/02_1.npy,cảm ơn,espeak_vi
+demo/test/03_1.npy,tạm biệt,espeak_vi
+demo/test/04_1.npy,tôi đi học,espeak_vi
+demo/test/05_1.npy,chúc ngủ ngon,espeak_vi
+demo/test/06_1.npy,hẹn gặp lại,espeak_vi

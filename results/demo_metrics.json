@@ -1,0 +1,50 @@
+{
+  "data": "eSpeak vi synthesized; same six phrases across all splits; distinct speed/pitch settings, not independent human speakers",
+  "train_samples": 18,
+  "validation_samples": 6,
+  "test_samples": 6,
+  "checkpoint_epoch": 277,
+  "parameters": 566879,
+  "greedy_wer": 0.13333333333333333,
+  "greedy_cer": 0.08928571428571429,
+  "greedy_exact": 4,
+  "closed_set_exact": 6,
+  "predictions": [
+    {
+      "file": "demo/test/01_1.wav",
+      "reference": "xin chào",
+      "greedy": "xin chào",
+      "closed_set": "xin chào"
+    },
+    {
+      "file": "demo/test/02_1.wav",
+      "reference": "cảm ơn",
+      "greedy": "cảm ơn",
+      "closed_set": "cảm ơn"
+    },
+    {
+      "file": "demo/test/03_1.wav",
+      "reference": "tạm biệt",
+      "greedy": "tạm iọc",
+      "closed_set": "tạm biệt"
+    },
+    {
+      "file": "demo/test/04_1.wav",
+      "reference": "tôi đi học",
+      "greedy": "tạm đi học",
+      "closed_set": "tôi đi học"
+    },
+    {
+      "file": "demo/test/05_1.wav",
+      "reference": "chúc ngủ ngon",
+      "greedy": "chúc ngủ ngon",
+      "closed_set": "chúc ngủ ngon"
+    },
+    {
+      "file": "demo/test/06_1.wav",
+      "reference": "hẹn gặp lại",
+      "greedy": "hẹn gặp lại",
+      "closed_set": "hẹn gặp lại"
+    }
+  ]
+}

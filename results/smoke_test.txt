@@ -1,0 +1,10 @@
+train 4 skipped 0
+validation 2 skipped 0
+test 2 skipped 0
+Parameters: 566879
+Epoch 1: train=40.2218 val=39.4942 WER=100.0% CER=100.0%
+Loss=39.4894 WER=100.00% CER=100.00%
+ể
+Parameters: 566879
+Epoch 2: train=39.4958 val=38.4868 WER=100.0% CER=100.0%
+SMOKE TEST PASSED (synthetic audio only)
